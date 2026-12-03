@@ -5,9 +5,9 @@ set -eo pipefail
 PATH=$PATH:/usr/local/bin:/usr/local/opt/gettext/bin:/usr/local/opt/automake/bin:/usr/local/opt/aclocal/bin:/opt/homebrew/bin
 
 XZ_VERSION="v5.8.4"
-OPENSSL_VERSION="openssl-3.6.5"
+OPENSSL_VERSION="openssl-4.1.1"
 LIBEVENT_VERSION="release-2.1.13-stable"
-TOR_VERSION="tor-0.4.9.17"
+TOR_VERSION="tor-0.4.9.18"
 ARTI_MOBILE_VERSION="arti-1.7.0"
 ARTI_VERSION="main"
 
@@ -157,7 +157,7 @@ build_libssl() {
     if [ -n "$CONFIG" ]; then
         ./Configure \
             no-shared \
-            no-ssl2 no-ssl3 no-tls1 no-tls1_1 \
+            no-tls1 no-tls1_1 \
             no-ocsp no-nextprotoneg no-psk no-srp no-ts \
             no-cmp no-cms no-ct \
             no-dgram no-dtls no-http no-quic no-srtp \
