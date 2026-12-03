@@ -33,8 +33,8 @@ let package = Package(
         .binaryTarget(
             name: "tor",
 //            path: "tor.xcframework"
-            url: "https://github.com/iCepa/Tor.framework/releases/download/409.17.1/tor.xcframework.zip",
-            checksum: "14e7875f5452cdbfd0fbc4efbaa1b4d16855a7fa94d42580adf4d73adeb241d1"
+            url: "https://github.com/iCepa/Tor.framework/releases/download/409.18.1/tor.xcframework.zip",
+            checksum: "30626596379e8873f7867c90d5c598398c92161eabff6c273f8dc62f7a5ea832"
         ),
         .target(
             name: "CTor",
@@ -45,8 +45,8 @@ let package = Package(
         .binaryTarget(
             name: "tor-nolzma",
 //            path: "tor-nolzma.xcframework"
-            url: "https://github.com/iCepa/Tor.framework/releases/download/409.17.1/tor-nolzma.xcframework.zip",
-            checksum: "39579058d205389ce6aaeda6b152b730bed18032ec987487218f9466e9cd6c49"
+            url: "https://github.com/iCepa/Tor.framework/releases/download/409.18.1/tor-nolzma.xcframework.zip",
+            checksum: "366fcc5b32979c160811b3580b30b209b39c434d259606d07d23c2a49949696a"
         ),
         .target(
             name: "CTorNoLzma",

@@ -12,9 +12,9 @@ Currently, the framework compiles in the following versions:
 
 | Component | Version  |
 |:--------- | --------:|
-| tor       | 0.4.9.17 |
+| tor       | 0.4.9.18 |
 | libevent  | 2.1.13   |
-| OpenSSL   | 3.6.5    |
+| OpenSSL   | 4.1.1    |
 | liblzma   | 5.8.4    |
 | Arti      | 1.7.0    |
 | Onionmasq | 0.6.2    |
