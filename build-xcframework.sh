@@ -275,6 +275,7 @@ build_libtor() {
     ## Apply patches:
     git restore . >> "$LOG" 2>&1
     git apply "$ROOT/Tor/mmap-cache.patch" >> "$LOG" 2>&1
+    git apply "$ROOT/Tor/log_unsafe_socks_warning.patch" >> "$LOG" 2>&1
 
     # Generate the configure script.
     if [ ! -f ./configure ]; then

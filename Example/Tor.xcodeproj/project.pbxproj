@@ -54,17 +54,15 @@
 		6003F5B7195388D20070C39A /* Tests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Tests-Info.plist"; sourceTree = "<group>"; };
 		606FC2411953D9B200FFA9A0 /* Tests-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Tests-Prefix.pch"; sourceTree = "<group>"; };
 		873B8AEA1B1F5CCA007FD442 /* Main.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = Main.storyboard; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		A0463DB82AA0DB0700AC9925 /* onionmasq.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; name = onionmasq.sh; path = ../Tor/onionmasq.sh; sourceTree = "<group>"; };
+		A042AE2F30D0574300006644 /* Brewfile */ = {isa = PBXFileReference; lastKnownFileType = text; name = Brewfile; path = ../Brewfile; sourceTree = SOURCE_ROOT; };
+		A042AE3030D0576200006644 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Package.swift; path = ../Package.swift; sourceTree = SOURCE_ROOT; };
 		A057DD252ED9F2800044B431 /* Tor-Example-Mac-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Tor-Example-Mac-Bridging-Header.h"; sourceTree = "<group>"; };
 		A057DD262ED9F2800044B431 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		A057DDA32EDDE7800044B431 /* Tor-Example-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Tor-Example-Bridging-Header.h"; sourceTree = "<group>"; };
 		A057DDA42EDDE7800044B431 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		A057DDA62EDDEEC80044B431 /* Launch Screen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = "Launch Screen.storyboard"; sourceTree = "<group>"; };
-		A06CF6682FF697D100B1F56B /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Package.swift; path = ../Package.swift; sourceTree = SOURCE_ROOT; };
 		A07DA5B42791AED000D62827 /* .gitmodules */ = {isa = PBXFileReference; lastKnownFileType = text; name = .gitmodules; path = ../.gitmodules; sourceTree = "<group>"; };
-		A0912FD12DEE026600071F53 /* Brewfile */ = {isa = PBXFileReference; lastKnownFileType = text; name = Brewfile; path = ../Brewfile; sourceTree = SOURCE_ROOT; };
 		A091B5002DEDF93000071F53 /* build-xcframework.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; name = "build-xcframework.sh"; path = "../build-xcframework.sh"; sourceTree = SOURCE_ROOT; };
-		A0C981E32A9F52D100E265EE /* mmap-cache.patch */ = {isa = PBXFileReference; lastKnownFileType = text; name = "mmap-cache.patch"; path = "../Tor/mmap-cache.patch"; sourceTree = "<group>"; };
 		A0F008FA27906DBA0073D36D /* TORConfigurationTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TORConfigurationTests.m; sourceTree = "<group>"; };
 		A0F008FB27906DBA0073D36D /* TORControllerTests.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TORControllerTests.m; sourceTree = "<group>"; };
 		A0F008FE27906F620073D36D /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; name = .gitignore; path = ../.gitignore; sourceTree = "<group>"; };
@@ -79,6 +77,12 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		A042B2D430D057C200006644 /* Tor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			name = Tor;
+			path = ../Tor;
+			sourceTree = SOURCE_ROOT;
+		};
 		A0D845CE3093B7CB007886E8 /* Resources */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Resources;
@@ -123,7 +127,15 @@
 		6003F581195388D10070C39A = {
 			isa = PBXGroup;
 			children = (
-				60FF7A9C1954A5C5007DD14C /* Podspec Metadata */,
+				3369E201AA8D44290EFDB264 /* README.md */,
+				591053441A46E47D764CDDAB /* LICENSE */,
+				A042AE2F30D0574300006644 /* Brewfile */,
+				A042AE3030D0576200006644 /* Package.swift */,
+				A0F008FE27906F620073D36D /* .gitignore */,
+				A07DA5B42791AED000D62827 /* .gitmodules */,
+				A091B5002DEDF93000071F53 /* build-xcframework.sh */,
+				A0F652B12FFBC931002371C3 /* fix_includes.pl */,
+				A042B2D430D057C200006644 /* Tor */,
 				6003F593195388D20070C39A /* Example-iOS */,
 				A0D845CE3093B7CB007886E8 /* Resources */,
 				6003F5B5195388D20070C39A /* Tests */,
@@ -179,23 +191,6 @@
 				606FC2411953D9B200FFA9A0 /* Tests-Prefix.pch */,
 			);
 			path = Tests;
-			sourceTree = "<group>";
-		};
-		60FF7A9C1954A5C5007DD14C /* Podspec Metadata */ = {
-			isa = PBXGroup;
-			children = (
-				A0912FD12DEE026600071F53 /* Brewfile */,
-				A06CF6682FF697D100B1F56B /* Package.swift */,
-				3369E201AA8D44290EFDB264 /* README.md */,
-				591053441A46E47D764CDDAB /* LICENSE */,
-				A0F008FE27906F620073D36D /* .gitignore */,
-				A07DA5B42791AED000D62827 /* .gitmodules */,
-				A0463DB82AA0DB0700AC9925 /* onionmasq.sh */,
-				A0C981E32A9F52D100E265EE /* mmap-cache.patch */,
-				A091B5002DEDF93000071F53 /* build-xcframework.sh */,
-				A0F652B12FFBC931002371C3 /* fix_includes.pl */,
-			);
-			name = "Podspec Metadata";
 			sourceTree = "<group>";
 		};
 		A0F0090A279070B40073D36D /* Example-Mac */ = {
